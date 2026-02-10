@@ -1,0 +1,8 @@
+# Robots.txt untuk APBMI
+# Generated: 2026-01-12 09:03:45
+# Environment: local
+
+User-agent: *
+Disallow: / # Block all on local
+
+Sitemap: http://127.0.0.1:8000/sitemap.xml
