@@ -63,7 +63,7 @@ class ForgotPasswordController extends Controller
         // Send email with the reset link using a blade template
         try {
             Mail::send('emails.reset-password', ['user' => $user, 'resetUrl' => $resetUrl], function ($message) use ($user) {
-                $message->to($user->email)->subject('Reset Password DEPALINDO');
+                $message->to($user->email)->subject('Reset Password ADI MAHFUDZ WUHADJI');
             });
         } catch (\Exception $e) {
             // Log but continue to redirect with success to avoid revealing mail failures to users

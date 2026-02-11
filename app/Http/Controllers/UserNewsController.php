@@ -380,7 +380,7 @@ class UserNewsController extends Controller
             return asset('storage/' . $author->profile_photo_path);
         }
 
-        $name = $author ? $author->name : 'Admin DEPALINDO';
+        $name = $author ? $author->name : 'Admin ADI MAHFUDZ WUHADJI';
         $encodedName = urlencode($name);
         return "https://ui-avatars.com/api/?name={$encodedName}&background=170D44&color=fff";
     }

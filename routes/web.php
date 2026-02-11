@@ -20,8 +20,7 @@ use Illuminate\Support\Facades\Artisan;
 use App\Http\Controllers\Writer\ProfileController as WriterProfileController;
 
 
-Route::get('/search', [SearchController::class, 'index'])->name('search');
-Route::get('/search/results', [SearchController::class, 'results'])->name('search.results');
+
 
 Route::get('/', function () {
     $seo = SeoService::forHome();
@@ -48,6 +47,7 @@ Route::get('/berita', [UserNewsController::class, 'index'])->name('news.index');
 Route::get('/berita/{slug}', [UserNewsController::class, 'show'])->name('news.show');
 
 Route::get('/galeri', [UserGalleryController::class, 'index'])->name('gallery.index');
+Route::get('/galeri/{gallery}', [UserGalleryController::class, 'show'])->name('gallery.show');
 
 Route::prefix('regulasi')->name('regulations.')->group(function () {
     Route::get('/', [RegulationController::class, 'index'])->name('index');

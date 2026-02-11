@@ -59,7 +59,7 @@
             {{-- Copyright --}}
             <div class="flex flex-col gap-1 text-center md:text-left">
                 <p class="text-gray-400 text-[10px] uppercase tracking-widest">
-                    © All Rights Reserved. 2026 Adi Mahfudz Wuhadji.
+                    © All Rights Reserved. 2026 csr by DUMEG.
                 </p>
                 <div class="flex gap-4 justify-center md:justify-start">
                     <a href="#" class="text-[10px] text-gray-300 hover:text-p300 uppercase">Terms</a>

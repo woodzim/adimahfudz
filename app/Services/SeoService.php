@@ -11,16 +11,16 @@ class SeoService
         $currentUrl = url()->current();
         
         $defaults = [
-            'title' => 'Dewan Pengguna Angkutan & Logistik Indonesia - DEPALINDO',
-            'description' => 'DEPALINDO adalah Dewan Pengguna Angkutan & Logistik Indonesia yang berfokus pada pengembangan industri bongkar muat nasional.',
+            'title' => 'ADI MAHFUDZ WUHADJI',
+            'description' => 'ADI MAHFUDZ WUHADJI - Bridging the Gap Between Industry Needs and Human Capital Competence',
             'url' => $currentUrl,
-            'image' => asset('images/logodepalindo.png'),
+            'image' => asset('images/logoadimahfudz.png'),
             'type' => $type,
             'robots' => 'index, follow',
-            'keywords' => 'bongkar muat, logistik, pelabuhan, indonesia, depalindo, asosiasi',
-            'author' => 'DEPALINDO',
+            'keywords' => 'bongkar muat, logistik, pelabuhan, indonesia, adi mahfudz, asosiasi',
+            'author' => 'ADI MAHFUDZ WUHADJI',
             'locale' => 'id_ID',
-            'site_name' => 'DEPALINDO - Dewan Pengguna Angkutan & Logistik Indonesia'
+            'site_name' => 'ADI MAHFUDZ WUHADJI - Bridging the Gap Between Industry Needs and Human Capital Competence'
         ];
 
         // Merge with provided data
@@ -32,32 +32,32 @@ class SeoService
     public static function forHome()
     {
         return self::generate('website', [
-            'title' => 'Beranda - Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO)',
-            'description' => 'Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO) - Organisasi profesional yang menaungi perusahaan bongkar muat di seluruh Indonesia.',
+            'title' => 'ADI MAHFUDZ WUHADJI',
+            'description' => 'ADI MAHFUDZ WUHADJI - Bridging the Gap Between Industry Needs and Human Capital Competence.',
         ]);
     }
 
     public static function forAbout()
     {
         return self::generate('website', [
-            'title' => 'Tentang Kami - DEPALINDO',
-            'description' => 'Profil, sejarah, dan visi misi Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO).',
+            'title' => 'Tentang - ADI MAHFUDZ WUHADJI',
+            'description' => 'Profil ADI MAHFUDZ WUHADJI.',
         ]);
     }
 
     public static function forStructure()
     {
         return self::generate('website', [
-            'title' => 'Struktur Organisasi - DEPALINDO',
-            'description' => 'Struktur organisasi dan kepengurusan Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO).',
+            'title' => 'Struktur Organisasi - ADI MAHFUDZ WUHADJI',
+            'description' => 'Struktur organisasi dan kepengurusan ADI MAHFUDZ WUHADJI.',
         ]);
     }
 
     public static function forContact()
     {
         return self::generate('website', [
-            'title' => 'Kontak Kami - DEPALINDO',
-            'description' => 'Hubungi Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO) untuk informasi dan kerjasama.',
+            'title' => 'Kontak Kami - ADI MAHFUDZ WUHADJI',
+            'description' => 'Hubungi ADI MAHFUDZ WUHADJI untuk informasi dan kerjasama.',
         ]);
     }
 
@@ -65,20 +65,20 @@ class SeoService
     {
         if ($news) {
             return self::generate('article', [
-                'title' => $news->title . ' - Berita DEPALINDO',
+                'title' => $news->title . ' - Berita ADI MAHFUDZ WUHADJI',
                 'description' => $news->desc ?? Str::limit(strip_tags($news->content), 160),
                 'url' => route('news.show', ['slug' => $news->slug]),
-                'image' => $news->thumbnail ? asset('storage/' . $news->thumbnail) : asset('images/logodepalindo.png'),
+                'image' => $news->thumbnail ? asset('storage/' . $news->thumbnail) : asset('images/logoadimahfudz.png'),
                 'published_time' => $news->publish_date ? $news->publish_date->toIso8601String() : null,
                 'modified_time' => $news->updated_at->toIso8601String(),
                 'tags' => implode(', ', is_array($news->tags) ? $news->tags : json_decode($news->tags ?? '[]', true) ?? []),
-                'author' => $news->author ? $news->author->name : 'DEPALINDO'
+                'author' => $news->author ? $news->author->name : 'ADI MAHFUDZ WUHADJI'
             ]);
         }
 
         return self::generate('website', [
-            'title' => 'Berita & Informasi - DEPALINDO',
-            'description' => 'Berita terkini, informasi, dan update seputar industri bongkar muat dan kegiatan DEPALINDO.',
+            'title' => 'Berita & Informasi - ADI MAHFUDZ WUHADJI',
+            'description' => 'Berita terkini, informasi, dan update seputar industri bongkar muat dan kegiatan ADI MAHFUDZ WUHADJI.',
             'url' => route('news.index')
         ]);
     }
@@ -86,8 +86,8 @@ class SeoService
     public static function forNewsSearch($searchTerm)
     {
         return self::generate('website', [
-            'title' => "Hasil Pencarian: '{$searchTerm}' - Berita DEPALINDO",
-            'description' => "Hasil pencarian berita untuk '{$searchTerm}' di Dewan Pengguna Angkutan & Logistik Indonesia.",
+            'title' => "Hasil Pencarian: '{$searchTerm}' - Berita ADI MAHFUDZ WUHADJI",
+            'description' => "Hasil pencarian berita untuk '{$searchTerm}' di ADI MAHFUDZ WUHADJI.",
             'url' => route('news.index', ['search' => $searchTerm])
         ]);
     }
@@ -95,8 +95,8 @@ class SeoService
     public static function forNewsCategory($categoryName)
     {
         return self::generate('website', [
-            'title' => "Berita Kategori {$categoryName} - DEPALINDO",
-            'description' => "Kumpulan berita dan informasi tentang {$categoryName} dari Dewan Pengguna Angkutan & Logistik Indonesia.",
+            'title' => "Berita Kategori {$categoryName} - ADI MAHFUDZ WUHADJI",
+            'description' => "Kumpulan berita dan informasi tentang {$categoryName} dari ADI MAHFUDZ WUHADJI.",
             'url' => route('news.index', ['category' => $categoryName])
         ]);
     }
@@ -104,8 +104,8 @@ class SeoService
     public static function forGallery()
     {
         return self::generate('website', [
-            'title' => 'Galeri Kegiatan - DEPALINDO',
-            'description' => 'Dokumentasi kegiatan, acara, dan aktivitas Dewan Pengguna Angkutan & Logistik Indonesia (DEPALINDO).',
+            'title' => 'Galeri Kegiatan - ADI MAHFUDZ WUHADJI',
+            'description' => 'Dokumentasi kegiatan, acara, dan aktivitas ADI MAHFUDZ WUHADJI.',
             'url' => route('gallery.index')
         ]);
     }
@@ -113,8 +113,8 @@ class SeoService
     public static function forGallerySearch($searchTerm)
     {
         return self::generate('website', [
-            'title' => "Hasil Pencarian: '{$searchTerm}' - Galeri DEPALINDO",
-            'description' => "Hasil pencarian galeri untuk '{$searchTerm}' di Dewan Pengguna Angkutan & Logistik Indonesia.",
+            'title' => "Hasil Pencarian: '{$searchTerm}' - Galeri ADI MAHFUDZ WUHADJI",
+            'description' => "Hasil pencarian galeri untuk '{$searchTerm}' di ADI MAHFUDZ WUHADJI.",
             'url' => route('gallery.index', ['search' => $searchTerm])
         ]);
     }
@@ -146,20 +146,20 @@ class SeoService
             '@type' => 'NewsArticle',
             'headline' => $news->title,
             'description' => $news->desc ?? Str::limit(strip_tags($news->content), 160),
-            'image' => $news->thumbnail ? [asset('storage/' . $news->thumbnail)] : [asset('images/logodepalindo.png')],
+            'image' => $news->thumbnail ? [asset('storage/' . $news->thumbnail)] : [asset('images/logoadimahfudz.png')],
             'datePublished' => $news->publish_date ? $news->publish_date->toIso8601String() : null,
             'dateModified' => $news->updated_at->toIso8601String(),
             'author' => [
                 '@type' => 'Organization',
-                'name' => $news->author ? $news->author->name : 'DEPALINDO',
+                'name' => $news->author ? $news->author->name : 'ADI MAHFUDZ WUHADJI',
                 'url' => url('/')
             ],
             'publisher' => [
                 '@type' => 'Organization',
-                'name' => 'DEPALINDO',
+                'name' => 'ADI MAHFUDZ WUHADJI',
                 'logo' => [
                     '@type' => 'ImageObject',
-                    'url' => asset('images/logodepalindo.png')
+                    'url' => asset('images/logoadimahfudz.png')
                 ]
             ]
         ];

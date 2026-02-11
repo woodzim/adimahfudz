@@ -128,6 +128,18 @@ class UserGalleryController extends Controller
     }
 
     /**
+     * Display the specified gallery item.
+     *
+     * @param  \App\Models\Gallery  $gallery
+     * @return \Illuminate\View\View
+     */
+    public function show(Gallery $gallery)
+    {
+        $seo = SeoService::forGalleryDetail($gallery); // Assuming a new SEO method for detail
+        return view('landing.gallery.show', compact('gallery', 'seo'));
+    }
+
+    /**
      * Get cover image URL with fallback
      */
     private function getCoverImageUrl($gallery)

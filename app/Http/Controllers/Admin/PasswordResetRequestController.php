@@ -70,7 +70,7 @@ class PasswordResetRequestController extends Controller
 
         try {
             Mail::send('emails.reset-password', ['user' => $user, 'resetUrl' => $resetUrl], function ($message) use ($user) {
-                $message->to($user->email)->subject('Reset Password DEPALINDO');
+                $message->to($user->email)->subject('Reset Password ADI MAHFUDZ WUHADJI');
             });
             // Mark request as resolved after sending
             $resetRequest->markAsResolved();

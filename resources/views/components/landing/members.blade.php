@@ -18,7 +18,7 @@
             @endphp
 
             <h2 class="text-center text-2xl sm:text-3xl font-medium text-gray-900 mb-8 md:mb-10">
-                Anggota <span class="text-p300 font-bold">DEPALINDO</span>
+                Anggota <span class="text-p300 font-bold">ADI MAHFUDZ WUHADJI</span>
             </h2>
             
             <div class="w-full bg-white border border-gray-200 shadow-xl rounded-2xl sm:rounded-3xl md:rounded-[3rem] py-6 sm:py-8 px-4 relative overflow-hidden group">
